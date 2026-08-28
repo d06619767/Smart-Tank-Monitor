@@ -1,0 +1,42 @@
+name: smart_tank_monitor
+description: "Smart Tank Monitor - live water tank monitoring over HC-05 Bluetooth Classic"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.6
+
+  # Bluetooth Classic (SPP) - for HC-05 communication. Android only.
+  flutter_bluetooth_serial: ^0.4.0
+
+  # Runtime permission requests (Bluetooth + Location)
+  permission_handler: ^11.3.1
+
+  # Charts for the last N level readings
+  fl_chart: ^0.69.0
+
+  # Local notifications for low/full threshold alerts
+  flutter_local_notifications: ^17.2.2
+
+  # State management
+  provider: ^6.1.2
+
+  # Persist settings (thresholds, notification toggle) across app restarts
+  shared_preferences: ^2.2.3
+
+  # Timestamp formatting ("Last updated: hh:mm:ss a")
+  intl: ^0.19.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
